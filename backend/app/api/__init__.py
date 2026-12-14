@@ -1,0 +1,2 @@
+"""FastAPI HTTP route handlers."""
+
